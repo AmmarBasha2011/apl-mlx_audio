@@ -1,20 +1,20 @@
 {
-  "name": "mlx_audio",
-  "package": "mlx-audio",
-  "version": "1.0.0",
-  "title": "مكتبة mlx_audio — مكتبة mlx_audio للغة APL للغة APL",
-  "description": "مكتبة mlx_audio للغة APL. كلمات عربية للغة APL تلف حزمة mlx_audio.",
-  "entry": "mlx_audio_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "mlx-audio"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "mlx_audio"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-mlx_audio"
+ "name": "mlx_audio",
+ "package": "mlx-audio",
+ "version": "1.0.0",
+ "title": "مكتبة mlx_audio للغة APL",
+ "description": "مكتبة mlx_audio للغة APL. كلمات عربية للغة APL تلف حزمة mlx_audio.",
+ "entry": "mlx_audio_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "mlx-audio"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "mlx_audio"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-mlx_audio"
 }
